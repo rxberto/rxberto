@@ -15,7 +15,7 @@
 
 - 🏢 **CEO y Fundador** de **Avialo** — Liderando el desarrollo de software y la transformación digital cloud.
 - 🎓 Estudiante de **Ingeniería de Telecomunicaciones** en la Universidad Politécnica de Madrid (UPM).
-- 🧠 **Experto en Inteligencia Artificial**: Nivel muy alto en diseño, integración y despliegue de modelos, abarcando Machine Learning y arquitecturas de Redes Neuronales.
+- 🧠 **Experto en Inteligencia Artificial**: Nivel alto en diseño, integración y despliegue de modelos, abarcando Machine Learning y arquitecturas de Redes Neuronales.
 - 🚀 Construyendo productos digitales desde cero con un enfoque en interfaces ultra-modernas y rendimiento impecable.
 - ✈️ Entusiasta de la innovación aeroespacial, el ecosistema emprendedor y la arquitectura cloud.
 
